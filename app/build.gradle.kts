@@ -23,3 +23,12 @@ android {
         jvmTarget = "17"
     }
 }
+
+defaultConfig {
+    applicationId = "com.example.koditorrshim"
+    minSdk = 21
+    targetSdk = 34
+    versionCode = 1
+    versionName = "1.0"
+    base.archivesName.set("KodiTorrShim")
+}
